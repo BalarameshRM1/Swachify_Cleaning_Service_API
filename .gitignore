@@ -51,6 +51,10 @@ CodeCoverage/
 # NUnit
 *.VisualState.xml
 TestResult.xml
+<<<<<<< HEAD
 nunit-*.xml
 obj
 .DS_Store
+=======
+nunit-*.xml
+>>>>>>> c4c7586b2d58e9d0bfe400e0a7297845170afe1e

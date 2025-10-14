@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Swachify_Cleaning_Service_API
 
 # install EF CLI (if not already)
@@ -21,3 +22,6 @@ dotnet ef dbcontext scaffold "Host=127.0.0.1;Port=5432;Database=swachify_dev;Use
   --schema public \
   --use-database-names \
   --force
+=======
+# Swachify_Cleaning_Service_API
+>>>>>>> c4c7586b2d58e9d0bfe400e0a7297845170afe1e
